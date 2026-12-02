@@ -11,7 +11,7 @@ I build systems around LLMs and real-time AI — from orchestration backends to 
 
 ### Tech
 
-Python · Kotlin · TypeScript · C++ · Jupyter Notebook · C
+Python · TypeScript · C++ · Jupyter Notebook · C · Kotlin 
 
 ### Get in touch
 
